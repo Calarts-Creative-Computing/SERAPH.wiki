@@ -6,7 +6,7 @@
 Built with ❤️ for artists, educators, and technologists.
 
 [GitHub](https://github.com/Calarts-Creative-Computing) · 
-[Website](https://critical.media) · 
+[Website](https://creativecomputing.calarts.edu/) · 
 [License](https://github.com/Calarts-Creative-Computing/Seraph/blob/main/LICENSE)
 
 
