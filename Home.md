@@ -1,5 +1,7 @@
 Welcome to the SERAPH wiki!
 
+### Seraph is an open platform for developing Teensy-based MIDI controllers and interactive musical interfaces. This repository provides a PCB design and sample demo code to help you build and customize your own MIDI devices.
+
 Quick Start
 Solder your Teensy to the board
 ◦ Use headers instead of soldering the Teensy directly to the PCB.
