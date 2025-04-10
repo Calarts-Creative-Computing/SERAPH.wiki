@@ -11,7 +11,6 @@ Built with ❤️ for artists, educators, and technologists.
 
 
 **California Institute of the Arts**  
-Mailing address:  
 24700 McBean Parkway  
 Valencia, CA 91355  
 Phone: (661) 255-1050
